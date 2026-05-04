@@ -1,0 +1,53 @@
+# 環境変数
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+*.egg
+
+# Node / React Native
+node_modules/
+.expo/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.yarn-integrity
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# テスト・カバレッジ
+.coverage
+htmlcov/
+.pytest_cache/
+coverage/
+*.lcov
+
+# Docker
+*.override.yml
+
+# iOS / Android
+frontend/ios/Pods/
+frontend/android/.gradle/
+frontend/android/app/build/
+*.keystore
+!debug.keystore
